@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="fade-in flex-grow flex items-center justify-center -mt-10 px-4">
+    <div class="bg-white p-10 sm:p-14 rounded-2xl shadow-2xl border border-gray-100 w-full max-w-md relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-gold-dark via-gold to-gold-light"></div>
+        <h2 class="text-3xl font-serif text-navy text-center mb-2">Авторизація</h2>
+        <p class="text-center text-gray-400 text-sm mb-8">Вхід до внутрішньої системи</p>
+        {% if error %}
+            <div class="bg-red-50 border-l-4 border-garnet text-garnet p-4 mb-6 rounded text-sm font-medium">
+                {{ error }}
+            </div>
+        {% endif %}
+        <form method="POST" class="space-y-6">
+            <div>
+                <label class="block text-sm font-medium text-graphite mb-2 uppercase tracking-wide">Логін</label>
+                <input type="text" name="username" required 
+                    class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-all text-navy" 
+                    placeholder="Введіть ваш логін">
+            </div>
+            <div>
+                <div class="flex justify-between items-center mb-2">
+                    <label class="block text-sm font-medium text-graphite uppercase tracking-wide">Пароль</label>
+                    <a href="#" class="text-xs text-gold hover:text-gold-dark transition-colors">Забули пароль?</a>
+                </div>
+                <input type="password" name="password" required 
+                    class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-all text-navy" 
+                    placeholder="Введіть ваш пароль">
+            </div>
+            <button type="submit" 
+                class="w-full py-3 px-4 bg-navy hover:bg-navy-light text-white font-medium rounded shadow-lg hover:shadow-xl transition-all uppercase tracking-wider text-sm mt-4 border border-navy hover:border-graphite">
+                Увійти
+            </button>
+        </form>
+        <div class="mt-8 text-center">
+            <span class="text-gray-500 text-sm">Немає акаунту?</span>
+            <a href="/register" class="text-gold hover:text-gold-dark font-medium text-sm ml-1 transition-colors">Зареєструватися</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

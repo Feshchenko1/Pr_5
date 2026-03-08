@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="fade-in max-w-7xl mx-auto w-full px-6 lg:px-8 mt-10">
+    <div class="relative bg-navy rounded-2xl overflow-hidden shadow-2xl mb-16">
+        <div class="absolute inset-0">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy to-transparent opacity-90"></div>
+            <div class="w-full h-full bg-graphite opacity-20"></div>
+        </div>
+        <div class="relative z-10 p-12 lg:p-24 flex flex-col justify-center max-w-2xl">
+            <h1 class="text-4xl lg:text-5xl font-serif text-white leading-tight mb-6">
+                Персональний підбір <br><span class="text-gold">ділового одягу</span>
+            </h1>
+            <p class="text-lg text-gray-300 mb-8 font-sans font-light">
+                Ексклюзивна CRM-система для управління стилем та індивідуальним пошиттям преміального сегменту. Створена для забезпечення бездоганного сервісу.
+            </p>
+            <div>
+                <a href="/login" class="inline-block px-8 py-3 bg-gold text-navy font-semibold rounded hover:bg-gold-hover transition-all shadow-lg text-sm tracking-wider uppercase">
+                    Увійти до системи
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mb-16">
+        <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 bg-navy text-gold rounded-full flex items-center justify-center mb-6">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+            </div>
+            <h3 class="text-xl font-serif text-navy mb-3">Детальний облік</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Повний цифровий облік гардеробу, розмірів та коригувань лекал для кожного клієнта.</p>
+        </div>
+        <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 bg-navy text-gold rounded-full flex items-center justify-center mb-6">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+            </div>
+            <h3 class="text-xl font-serif text-navy mb-3">Персоналізація</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Інтелектуальна система підбору образів на основі попередніх покупок та уподобань стилю.</p>
+        </div>
+        <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+            <div class="w-12 h-12 bg-navy text-gold rounded-full flex items-center justify-center mb-6">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+            </div>
+            <h3 class="text-xl font-serif text-navy mb-3">Оптимізація таймінгу</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">Збільшення швидкості та якості обслуговування завдяки зручному інструменту для менеджера.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

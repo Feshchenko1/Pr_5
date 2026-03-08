@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="fade-in max-w-2xl mx-auto w-full px-4 mt-6">
+    <div class="bg-white p-10 rounded-2xl shadow-xl border border-gray-100">
+        <h2 class="text-3xl font-serif text-navy mb-8 border-b border-gray-100 pb-4">Редагування завдання</h2>
+        <form method="POST" class="space-y-6">
+            <div>
+                <label class="block text-sm font-semibold text-graphite mb-2 uppercase tracking-wide">Ім'я клієнта</label>
+                <input type="text" name="client_name" value="{{ task.client_name }}" required 
+                    class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded outline-none focus:border-bronze focus:ring-1 focus:ring-bronze transition-all text-navy font-serif text-lg">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold text-graphite mb-2 uppercase tracking-wide">Деталі підбору</label>
+                <input type="text" name="details" value="{{ task.details }}" required 
+                    class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded outline-none focus:border-bronze focus:ring-1 focus:ring-bronze transition-all text-gray-700">
+            </div>
+            <div class="flex items-center space-x-4 pt-6">
+                <button type="submit" 
+                    class="px-8 py-3 bg-bronze hover:bg-gold-dark text-white font-medium rounded shadow transition-all uppercase tracking-wide text-sm">
+                    Зберегти зміни
+                </button>
+                <a href="/tasks" class="px-6 py-3 text-gray-500 hover:text-navy uppercase tracking-wide text-sm font-medium transition-colors">
+                    Скасувати
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html class="light" lang="uk"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wardrobe Styling Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0f172a", // Deep Navy
+                        "accent-gold": "#b49d6c", // Gold
+                        "accent-bronze": "#8c7355", // Bronze
+                        "accent-garnet": "#7c2d12", // Muted Red/Garnet
+                        "background-light": "#f8f9fa", // Light Graphite/Off-white
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .sidebar-icon {
+            color: #b49d6c; /* Gold accent */
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .font-serif-elegant {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light text-slate-900 min-h-screen flex">
+<aside class="w-72 bg-primary text-slate-100 flex flex-col border-r border-slate-800 shrink-0">
+<div class="p-8 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-accent-gold flex items-center justify-center text-primary">
+<span class="material-symbols-outlined font-bold">diamond</span>
+</div>
+<div>
+<h1 class="text-lg font-bold tracking-tight text-white">WARDROBE</h1>
+<p class="text-[10px] uppercase tracking-[0.2em] text-accent-gold font-semibold">Premium CRM</p>
+</div>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-1">
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-400 hover:text-accent-gold transition-colors" href="#">
+<span class="material-symbols-outlined sidebar-icon">dashboard</span>
+<span class="text-sm font-medium tracking-wide">Панель приладів</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg bg-white/5 text-accent-gold transition-colors" href="#">
+<span class="material-symbols-outlined sidebar-icon">calendar_today</span>
+<span class="text-sm font-medium tracking-wide">Завдання</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-400 hover:text-accent-gold transition-colors" href="#">
+<span class="material-symbols-outlined sidebar-icon">group</span>
+<span class="text-sm font-medium tracking-wide">Клієнти</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-400 hover:text-accent-gold transition-colors" href="#">
+<span class="material-symbols-outlined sidebar-icon">checkroom</span>
+<span class="text-sm font-medium tracking-wide">Гардероб</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 rounded-lg text-slate-400 hover:text-accent-gold transition-colors" href="#">
+<span class="material-symbols-outlined sidebar-icon">payments</span>
+<span class="text-sm font-medium tracking-wide">Фінанси</span>
+</a>
+</nav>
+<div class="p-6 border-t border-slate-800">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-slate-700 overflow-hidden">
+<img alt="Manager Portrait" data-alt="Portrait of a professional concierge manager" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4_rTiCrQr4wsY9Kl-OJihWM9q2aAq6JDBl9OgehOYWIK1GohH1DyuGJeNo-NiLjPVNzOTQsfGkxZtGkh7XAhbqejYW7annRzvDBxC-rRskASBwLSxY4Hd68etRfH1Uhpp59VYjUjYF_7LCUBtoOXNKrl_Q2xtpyg66q_9o60ASrgPQY47xMJ8yr1rfGWpcmZ29gL44CRBaZG1QQGyS7Sfv0Pr20s02zaJ9D4ikMF_eQfPkjcBUK_Cnc3zsaqrNWiPLnOs1r8BmMQ8"/>
+</div>
+<div class="overflow-hidden">
+<p class="text-sm font-semibold truncate">Олександр В.</p>
+<p class="text-xs text-slate-500 truncate">Старший стиліст</p>
+</div>
+<span class="material-symbols-outlined text-slate-500 ml-auto cursor-pointer hover:text-accent-gold">settings</span>
+</div>
+</div>
+</aside>
+<main class="flex-1 overflow-y-auto px-12 py-10">
+<header class="mb-12 flex justify-between items-end">
+<div>
+<h2 class="text-4xl font-serif-elegant text-primary mb-2">Завдання на примірку та підбір</h2>
+<p class="text-slate-500 font-light tracking-wide uppercase text-xs">Управління ексклюзивним стилем та персональними запитами</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg border border-slate-200 shadow-sm text-sm text-slate-600">
+<span class="material-symbols-outlined text-accent-gold text-lg">filter_alt</span>
+                    Фільтри
+                </div>
+</div>
+</header>
+<section class="mb-12 bg-white p-8 rounded-xl border border-slate-200 shadow-sm">
+<h3 class="text-lg font-bold text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-accent-gold">add_circle</span>
+                Додати нове завдання
+            </h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-end">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">Ім'я клієнта</label>
+<input class="w-full bg-background-light border-slate-200 rounded-lg px-4 py-3 text-sm focus:ring-1 focus:ring-accent-gold focus:border-accent-gold outline-none transition-all placeholder:text-slate-400" placeholder="Прим. Олена Зелінська" type="text"/>
+</div>
+<div class="space-y-2 md:col-span-1">
+<label class="text-xs font-bold uppercase tracking-widest text-slate-500 ml-1">Деталі завдання</label>
+<input class="w-full bg-background-light border-slate-200 rounded-lg px-4 py-3 text-sm focus:ring-1 focus:ring-accent-gold focus:border-accent-gold outline-none transition-all placeholder:text-slate-400" placeholder="Підбір вечірнього образу..." type="text"/>
+</div>
+<button class="bg-primary text-accent-gold font-bold text-sm uppercase tracking-widest py-3.5 px-8 rounded-lg hover:bg-slate-800 transition-all shadow-md active:scale-[0.98]">
+                    Додати завдання
+                </button>
+</div>
+</section>
+<div class="grid grid-cols-1 xl:grid-cols-2 2xl:grid-cols-3 gap-8">
+<div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group">
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] bg-accent-gold/10 text-accent-gold font-bold px-2 py-1 rounded uppercase tracking-tighter">Терміново</span>
+<span class="text-slate-400 text-[11px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            Сьогодні, 14:30
+                        </span>
+</div>
+<h4 class="text-2xl font-serif-elegant text-primary mb-3">Віктор Громов</h4>
+<p class="text-slate-600 text-sm leading-relaxed mb-6 font-light">
+                        Підготовка до благодійного вечора. Потрібен смокінг (Brioni або Tom Ford). Акцент на класичні аксесуари та лаковане взуття.
+                    </p>
+<div class="flex gap-3 border-t border-slate-100 pt-6">
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-bronze/10 text-accent-bronze font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-bronze hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Редагувати
+                        </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-garnet/10 text-accent-garnet font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-garnet hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Видалити
+                        </button>
+</div>
+</div>
+</div>
+<div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] bg-slate-100 text-slate-500 font-bold px-2 py-1 rounded uppercase tracking-tighter">Планово</span>
+<span class="text-slate-400 text-[11px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            Завтра, 10:00
+                        </span>
+</div>
+<h4 class="text-2xl font-serif-elegant text-primary mb-3">Анна Коваль</h4>
+<p class="text-slate-600 text-sm leading-relaxed mb-6 font-light">
+                        Сезонне оновлення гардеробу (Cruise Collection). Примірка в готелі Hyatt. Основні бренди: Loro Piana, Brunello Cucinelli.
+                    </p>
+<div class="flex gap-3 border-t border-slate-100 pt-6">
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-bronze/10 text-accent-bronze font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-bronze hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Редагувати
+                        </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-garnet/10 text-accent-garnet font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-garnet hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Видалити
+                        </button>
+</div>
+</div>
+</div>
+<div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] bg-slate-100 text-slate-500 font-bold px-2 py-1 rounded uppercase tracking-tighter">Планово</span>
+<span class="text-slate-400 text-[11px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            18 Жовтня
+                        </span>
+</div>
+<h4 class="text-2xl font-serif-elegant text-primary mb-3">Дмитро Савченко</h4>
+<p class="text-slate-600 text-sm leading-relaxed mb-6 font-light">
+                        Стилізація для бізнес-форуму. Потрібен сучасний діловий стиль без краваток. Примірка в офісі клієнта.
+                    </p>
+<div class="flex gap-3 border-t border-slate-100 pt-6">
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-bronze/10 text-accent-bronze font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-bronze hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Редагувати
+                        </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-garnet/10 text-accent-garnet font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-garnet hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Видалити
+                        </button>
+</div>
+</div>
+</div>
+<div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] bg-accent-gold/10 text-accent-gold font-bold px-2 py-1 rounded uppercase tracking-tighter">Терміново</span>
+<span class="text-slate-400 text-[11px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            Сьогодні, 18:00
+                        </span>
+</div>
+<h4 class="text-2xl font-serif-elegant text-primary mb-3">Марія Левицька</h4>
+<p class="text-slate-600 text-sm leading-relaxed mb-6 font-light">
+                        Підбір образу для фотосесії Vogue. Концепція: мінімалізм 90-х. Необхідно замовити речі з нової колекції Saint Laurent.
+                    </p>
+<div class="flex gap-3 border-t border-slate-100 pt-6">
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-bronze/10 text-accent-bronze font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-bronze hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Редагувати
+                        </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-garnet/10 text-accent-garnet font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-garnet hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Видалити
+                        </button>
+</div>
+</div>
+</div>
+<div class="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="text-[10px] bg-slate-100 text-slate-500 font-bold px-2 py-1 rounded uppercase tracking-tighter">В роботі</span>
+<span class="text-slate-400 text-[11px] font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+                            20 Жовтня
+                        </span>
+</div>
+<h4 class="text-2xl font-serif-elegant text-primary mb-3">Костянтин Б.</h4>
+<p class="text-slate-600 text-sm leading-relaxed mb-6 font-light">
+                        Повний розбір гардеробу та вилучення неактуальних позицій. Формування списку покупок на осінній сезон.
+                    </p>
+<div class="flex gap-3 border-t border-slate-100 pt-6">
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-bronze/10 text-accent-bronze font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-bronze hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">edit</span>
+                            Редагувати
+                        </button>
+<button class="flex-1 flex items-center justify-center gap-2 bg-accent-garnet/10 text-accent-garnet font-bold text-[11px] uppercase tracking-widest py-2.5 rounded-lg hover:bg-accent-garnet hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">delete</span>
+                            Видалити
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

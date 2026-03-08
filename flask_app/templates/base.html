@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Style CRM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: { DEFAULT: '#0f172a', light: '#1e293b' },
+                        graphite: '#334155',
+                        gold: { DEFAULT: '#d4af37', hover: '#fde047', dark: '#a16207' },
+                        bronze: '#b08d57',
+                        garnet: '#800000',
+                        emerald: '#065f46'
+                    },
+                    fontFamily: {
+                        serif: ['"Noto Serif"', 'Georgia', 'serif'],
+                        sans: ['Manrope', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap');
+        body { font-family: 'Manrope', sans-serif; background-color: #f8fafc; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        /* Subtle fade-in animation */
+        .fade-in { animation: fadeIn 0.5s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen text-graphite antialiased">
+    <header class="bg-navy text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <a href="/" class="text-2xl font-serif tracking-wide text-gold flex items-center gap-2">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        TailorCRM
+                    </a>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="/" class="text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide">ГОЛОВНА</a>
+                    <a href="/about" class="text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide">ПРО НАС</a>
+                    <a href="/form" class="text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide">ФОРМА</a>
+                    <a href="/tasks" class="text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide">ЗАВДАННЯ</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    {% if session.get('manager_id') %}
+                        <a href="/logout" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">Вийти</a>
+                    {% else %}
+                        <a href="/login" class="text-sm font-medium text-gray-300 hover:text-gold transition-colors">Вхід</a>
+                        <a href="/register" class="text-sm font-medium px-4 py-2 bg-gold text-navy rounded hover:bg-gold-hover transition-colors shadow-sm">Реєстрація</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow flex flex-col pt-8 pb-12">
+        {% block content %}{% endblock %}
+    </main>
+    <footer class="bg-navy-light text-gray-400 py-8 text-center text-sm border-t border-gray-700">
+        <p class="font-serif mb-2 text-gray-300">ПЕРСОНАЛЬНИЙ ПІДБІР ДІЛОВОГО ОДЯГУ</p>
+        <p>&copy; 2026 TailorCRM. Внутрішня система управління.</p>
+    </footer>
+</body>
+</html>

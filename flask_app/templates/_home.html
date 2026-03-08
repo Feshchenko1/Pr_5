@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html class="dark" lang="uk"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1132d4",
+                        "gold": "#C5A059",
+                        "graphite": "#1C1F2B",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0A0C14",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Georgia", "serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #F1D491 50%, #C5A059 100%);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #C5A059 0%, #F1D491 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 md:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="size-8 flex items-center justify-center rounded bg-primary text-white">
+<span class="material-symbols-outlined !text-xl">architecture</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight uppercase dark:text-white">Tailor<span class="text-gold">CRM</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-gold transition-colors" href="#">Головна</a>
+<a class="text-sm font-medium hover:text-gold transition-colors" href="#">Про нас</a>
+<a class="text-sm font-medium hover:text-gold transition-colors" href="#">Завдання</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="text-sm font-semibold hover:text-gold transition-colors">Вхід</button>
+<button class="hidden lg:flex px-6 py-2.5 bg-primary text-white text-sm font-bold rounded-lg hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
+                    Панель управління
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="relative w-full overflow-hidden border-b border-slate-200 dark:border-slate-800">
+<div class="grid lg:grid-cols-2 min-h-[85vh]">
+<div class="flex flex-col justify-center px-6 md:px-20 py-20 z-10 bg-background-light dark:bg-background-dark">
+<div class="space-y-8 max-w-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-gold/30 bg-gold/5 text-gold text-xs font-bold tracking-widest uppercase">
+                            Premium Management System
+                        </div>
+<h1 class="font-serif text-5xl md:text-7xl leading-[1.1] text-slate-900 dark:text-white font-light">
+                            Персональний <span class="italic">підбір</span> ділового одягу
+                        </h1>
+<p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed font-light">
+                            Ексклюзивна CRM-система для управління стилем та індивідуальним пошиттям преміального сегменту. Створена для бездоганного сервісу.
+                        </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="px-8 py-4 bg-primary text-white font-bold rounded-lg flex items-center justify-center gap-2 hover:translate-y-[-2px] transition-all">
+                                Розпочати роботу
+                                <span class="material-symbols-outlined !text-sm">arrow_forward</span>
+</button>
+<button class="px-8 py-4 border border-slate-300 dark:border-slate-700 font-bold rounded-lg hover:bg-slate-50 dark:hover:bg-slate-900 transition-all text-center">
+                                Ознайомитись з функціями
+                             </button>
+</div>
+</div>
+</div>
+<div class="relative hidden lg:block bg-graphite overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-background-dark to-transparent z-10"></div>
+<div class="h-full w-full bg-cover bg-center transition-transform duration-700 hover:scale-105" data-alt="Luxury tailor atelier with organized fabrics and measurement tools" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCCIfDcskD5bYpn65L9PIsx9-C9UMoslac_tA0a1Cxvvi1B8GqrVdiVZzRABucrh6uFaSdmCJC29ZcpO-V1W60QRsXzhUAQ5mZnlGEqpU2Ay-qnaeMhJoaBptpnLhKZ6G2hpTKAE1DX3WMmEPCzniO3HvsqwufwoOWlPPXSvhH1WhGRGyBzPI0ZNCuBPe3dG2esTbAYlDD3uN7Xw4HMiEV9MFq-2GAOtR1TPjOBO86Szd-KlNbVA-CkSZevRQY5Yllt6O_LEikl3xZx');">
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 md:px-20 bg-slate-50 dark:bg-slate-900/30">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row gap-16 items-start">
+<div class="lg:w-1/3">
+<h2 class="text-3xl font-serif font-light text-slate-900 dark:text-white mb-6">Про систему</h2>
+<div class="w-20 h-1 bg-gold mb-6"></div>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Внутрішній інструмент для менеджерів, що забезпечує бездоганний сервіс та персоналізований підхід до кожного клієнта. Ми об'єднали традиції класичного пошиття з сучасними технологіями аналітики.
+                        </p>
+</div>
+<div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group p-8 bg-white dark:bg-graphite border border-slate-100 dark:border-slate-800 rounded-xl hover:border-gold/50 transition-all shadow-sm">
+<span class="material-symbols-outlined text-gold !text-4xl mb-6 group-hover:scale-110 transition-transform">dresser</span>
+<h3 class="text-xl font-bold mb-3">Управління гардеробом</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Повний облік одиниць одягу та аксесуарів у цифровому форматі.</p>
+</div>
+<div class="group p-8 bg-white dark:bg-graphite border border-slate-100 dark:border-slate-800 rounded-xl hover:border-gold/50 transition-all shadow-sm">
+<span class="material-symbols-outlined text-gold !text-4xl mb-6 group-hover:scale-110 transition-transform">insights</span>
+<h3 class="text-xl font-bold mb-3">Аналітика вподобань</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Інтелектуальна система підбору образів на основі попередніх покупок.</p>
+</div>
+<div class="group p-8 bg-white dark:bg-graphite border border-slate-100 dark:border-slate-800 rounded-xl hover:border-gold/50 transition-all shadow-sm">
+<span class="material-symbols-outlined text-gold !text-4xl mb-6 group-hover:scale-110 transition-transform">history_edu</span>
+<h3 class="text-xl font-bold mb-3">Історія примірок</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Детальний архів усіх візитів та коригувань лекал клієнта.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 md:px-20 bg-background-light dark:bg-background-dark">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-serif font-light text-slate-900 dark:text-white mb-4 italic">Наші завдання</h2>
+<p class="text-slate-500 dark:text-slate-400 max-w-2xl mx-auto">
+                        Забезпечення найвищого стандарту операційної діяльності для ательє преміум-класу.
+                    </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="relative overflow-hidden group p-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-center">
+<div class="absolute top-0 right-0 w-24 h-24 bg-gold/5 -mr-12 -mt-12 rounded-full group-hover:scale-150 transition-transform"></div>
+<span class="material-symbols-outlined text-gold !text-3xl mb-4">schedule</span>
+<h4 class="text-lg font-bold mb-2">Оптимізація таймінгу</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                            Зменшення часу на підбір образу на 40% завдяки цифровим каталогам.
+                        </p>
+</div>
+<div class="relative overflow-hidden group p-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-center">
+<div class="absolute top-0 right-0 w-24 h-24 bg-gold/5 -mr-12 -mt-12 rounded-full group-hover:scale-150 transition-transform"></div>
+<span class="material-symbols-outlined text-gold !text-3xl mb-4">person_search</span>
+<h4 class="text-lg font-bold mb-2">Персоналізація</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                            Створення унікального профілю стилю для кожного гостя.
+                        </p>
+</div>
+<div class="relative overflow-hidden group p-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-center">
+<div class="absolute top-0 right-0 w-24 h-24 bg-gold/5 -mr-12 -mt-12 rounded-full group-hover:scale-150 transition-transform"></div>
+<span class="material-symbols-outlined text-gold !text-3xl mb-4">verified</span>
+<h4 class="text-lg font-bold mb-2">Контроль якості</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                            Моніторинг кожного етапу пошиття в реальному часі.
+                        </p>
+</div>
+<div class="relative overflow-hidden group p-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-center">
+<div class="absolute top-0 right-0 w-24 h-24 bg-gold/5 -mr-12 -mt-12 rounded-full group-hover:scale-150 transition-transform"></div>
+<span class="material-symbols-outlined text-gold !text-3xl mb-4">assessment</span>
+<h4 class="text-lg font-bold mb-2">Звітність</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                            Автоматичне формування фінансових та операційних звітів.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 md:px-20">
+<div class="max-w-5xl mx-auto rounded-2xl overflow-hidden bg-graphite dark:bg-slate-900 relative">
+<div class="absolute inset-0 bg-primary/10 opacity-50"></div>
+<div class="relative z-10 p-12 md:p-20 text-center flex flex-col items-center">
+<h2 class="text-3xl md:text-5xl font-serif text-white mb-6">Готові підвищити стандарт обслуговування?</h2>
+<p class="text-slate-300 mb-10 max-w-xl mx-auto leading-relaxed">
+                        Приєднуйтесь до провідних менеджерів стилю та почніть використовувати TailorCRM вже сьогодні для вашого ательє.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="px-10 py-4 gold-gradient text-slate-900 font-bold rounded-lg hover:shadow-xl hover:shadow-gold/20 transition-all">
+                            Почати пробний період
+                        </button>
+<button class="px-10 py-4 border border-white/20 text-white font-bold rounded-lg hover:bg-white/10 transition-all">
+                            Зв'язатись з підтримкою
+                        </button>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 gold-gradient"></div>
+</div>
+</section>
+</main>
+<footer class="py-12 px-6 md:px-20 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="size-6 flex items-center justify-center rounded-sm bg-primary text-white">
+<span class="material-symbols-outlined !text-sm">architecture</span>
+</div>
+<h2 class="text-md font-bold uppercase dark:text-white">Tailor<span class="text-gold">CRM</span></h2>
+</div>
+<div class="flex gap-8 text-sm text-slate-500 dark:text-slate-400">
+<a class="hover:text-gold transition-colors" href="#">Приватність</a>
+<a class="hover:text-gold transition-colors" href="#">Умови використання</a>
+<a class="hover:text-gold transition-colors" href="#">Контакти</a>
+</div>
+<div class="text-sm text-slate-400">
+                © 2024 TailorCRM Premium Edition. Всі права захищені.
+            </div>
+</div>
+</footer>
+</div>
+</body></html>
